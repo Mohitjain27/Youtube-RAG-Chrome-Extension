@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YouTube RAG</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <div class="brand"><span class="logo">▶</span><div><h1>YouTube RAG</h1><p>Ask the current video's transcript</p></div></div>
+    <section class="video-card"><span class="label">Current video</span><div id="videoTitle">Detecting YouTube tab…</div></section>
+    <form id="askForm">
+      <label for="question">Your question</label>
+      <textarea id="question" rows="4" placeholder="e.g. Summarize the main points" required></textarea>
+      <button id="askButton" type="submit">Ask video</button>
+    </form>
+    <div id="status" class="status" aria-live="polite"></div>
+    <section id="answerCard" class="answer-card hidden"><div class="answer-heading">Answer</div><div id="answer"></div></section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
